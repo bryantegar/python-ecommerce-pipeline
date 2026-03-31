@@ -1,0 +1,12 @@
+# Python Order App
+
+Aplikasi sederhana untuk menghitung total pendapatan dan pajak menggunakan Python (OOP).
+
+## Features
+- Object Oriented Programming
+- Multi order processing
+- Tax calculation
+
+## Example Output
+Total Pendapatan: 600000
+Total Pajak: 60000
